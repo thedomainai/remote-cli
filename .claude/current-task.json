@@ -1,0 +1,8 @@
+{
+  "issueNumber": 1,
+  "issueUrl": "https://github.com/thedomainai/remote-cli/issues/1",
+  "branch": "feat/1-websocket-remote-cli",
+  "title": "Implement WebSocket-based remote CLI",
+  "status": "in-progress",
+  "createdAt": "2026-01-30T00:00:00.000Z"
+}
